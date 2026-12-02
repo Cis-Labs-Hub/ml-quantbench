@@ -1,0 +1,19 @@
+base,a,b,why,ratio_en,ratio_en_lo,ratio_en_hi,ratio_nonen,ratio_nonen_lo,ratio_nonen_hi,did,did_lo,did_hi
+qwen38,qwen38-radixark-nvfp4,qwen38-nvidia-nvfp4,English vs ~14% multilingual calibration (pre-registered),1.202346,1.015239,1.449998,1.182291,1.1539,1.211464,0.983395,0.815379,1.167832
+qwen38,qwen38-radixark-nvfp4@kvbf16,qwen38-nvidia-nvfp4,"same, both with a BF16 KV cache",1.106419,0.904841,1.383678,1.159798,1.131144,1.187625,1.052221,0.846495,1.288909
+qwen38,qwen38-unsloth-nvfp4,qwen38-nvidia-nvfp4,undocumented vs multilingual calibration,0.691938,0.579712,0.821636,0.622539,0.602782,0.642639,0.919337,0.772639,1.094793
+qwen38,qwen38-unsloth-nvfp4@kvbf16,qwen38-nvidia-nvfp4,"same, both with a BF16 KV cache",0.746531,0.596342,0.918168,0.606194,0.584701,0.627706,0.828968,0.674913,1.038863
+qwen38,qwen38-fp8,qwen38-nvidia-nvfp4,data-free vs multilingual,0.144863,0.107885,0.189722,0.09605,0.088716,0.103916,0.656032,0.47101,0.875676
+qwen38,qwen38-radixark-nvfp4,qwen38-radixark-nvfp4@kvbf16,KV cache effect: FP8 (scale 1.0) vs BF16,1.086701,0.958468,1.253923,1.019394,1.002443,1.038562,0.934589,0.807239,1.059649
+qwen38,qwen38-unsloth-nvfp4,qwen38-unsloth-nvfp4@kvbf16,KV cache effect: FP8 (calibrated) vs BF16,0.926871,0.771086,1.114803,1.026963,1.000293,1.053093,1.109013,0.921759,1.342036
+qwen38,qwen38-radixark-nvfp4,qwen38-nvidia-nvfp4,"calibration-language subset: KL ratio in de, es, fr, ja, zh over the other non-English languages",,,,,,,0.963706,0.906274,1.029216
+qwen38,qwen38-radixark-nvfp4@kvbf16,qwen38-nvidia-nvfp4,"calibration-language subset: KL ratio in de, es, fr, ja, zh over the other non-English languages",,,,,,,0.996802,0.932483,1.062256
+gemma4,gemma4-redhat-nvfp4,gemma4-nvidia-nvfp4,English-only vs mostly-English calibration (pre-registered),3.25965,2.904152,3.654118,2.795005,2.728569,2.867136,0.896078,0.802377,1.01447
+gemma4,gemma4-redhat-nvfp4,gemma4-nvidia-nvfp4@kvbf16,"same, nvidia with a BF16 KV cache like RedHat",3.63895,3.158689,4.203553,3.042851,2.963697,3.129295,0.883119,0.763469,1.023811
+gemma4,gemma4-redhat-fp8,gemma4-nvidia-nvfp4,data-free vs mostly English,0.251698,0.206226,0.29318,0.253527,0.241947,0.265239,1.036934,0.879009,1.267774
+gemma4,gemma4-unsloth-udq4km,gemma4-nvidia-nvfp4,"imatrix GGUF vs NVFP4 (cross-engine, same samples)",0.191969,0.143169,0.248066,0.248832,0.238398,0.259701,1.304942,1.010393,1.761348
+gemma4,gemma4-nvidia-nvfp4,gemma4-nvidia-nvfp4@kvbf16,KV cache effect: FP8 (scale 1.0) vs BF16,1.116362,1.023591,1.221779,1.088675,1.067754,1.10966,0.985538,0.897903,1.075611
+gemma4,gemma4-redhat-nvfp4,gemma4-redhat-nvfp4@w4a16,"activation quantization: W4A4 vs W4A16, same weights",1.664182,1.59253,1.751938,1.695182,1.672261,1.717139,1.012995,0.961481,1.061718
+gemma4,gemma4-redhat-nvfp4@w4a16,gemma4-redhat-nvfp4-dqfused,Marlin W4A16 vs offline-dequantized BF16 with the same fused scales (should be ~1),0.994791,0.983175,1.005126,1.000311,0.997113,1.003423,1.006108,0.995223,1.018266
+gemma4,gemma4-redhat-nvfp4-dqfused,gemma4-redhat-nvfp4-dq,vLLM fused-scale rule vs per-projection scales,0.996725,0.987651,1.00507,0.999933,0.997718,1.002193,1.003649,0.994998,1.013429
+gemma4,gemma4-redhat-nvfp4-dq,gemma4-nvidia-nvfp4@kvbf16,RedHat weight error alone vs nvidia (BF16 KV),2.205303,1.920076,2.568162,1.794562,1.751554,1.842034,0.863346,0.742332,0.998749

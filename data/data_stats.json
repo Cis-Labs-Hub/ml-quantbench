@@ -1,0 +1,179 @@
+{
+ "seed": "mlquantbench-v1",
+ "sources": {
+  "wmt": {
+   "repo": "google/wmt24pp",
+   "revision": "fd7405c06494bc66a57b25f55d217a72f96e60dc",
+   "license": "apache-2.0"
+  },
+  "belebele": {
+   "repo": "facebook/belebele",
+   "revision": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+   "license": "cc-by-sa-4.0"
+  },
+  "gmmlu": {
+   "repo": "CohereLabs/Global-MMLU-Lite",
+   "revision": "36c2fd756f19ccf13a9a96c8e53ccecc02192b8b",
+   "license": "apache-2.0"
+  },
+  "include": {
+   "repo": "CohereLabs/include-base-44",
+   "revision": "d2e1f6015f67a43c02a9a68db98e2298e2d6a660",
+   "license": "apache-2.0"
+  },
+  "mgsm": {
+   "repo": "juletxara/mgsm",
+   "revision": "b2f13d426afe3be8d69a7e739b36724db8b66bbc",
+   "license": "cc-by-sa-4.0"
+  },
+  "aya": {
+   "repo": "CohereLabs/aya_evaluation_suite",
+   "revision": "e69f652e99144bf9e5019caa6c940fa1e9a24ba3",
+   "license": "apache-2.0"
+  }
+ },
+ "files": {
+  "ref_text": {
+   "rows": 1800,
+   "sha256": "38ed80d928a007312a4765dea17139ee0c98f000a036be6337c7de89becc6f19",
+   "per_lang": {
+    "en": 60,
+    "zh": 60,
+    "es": 60,
+    "fr": 60,
+    "de": 60,
+    "ja": 60,
+    "ar": 60,
+    "pt": 60,
+    "ru": 60,
+    "ko": 60,
+    "hi": 60,
+    "tr": 60,
+    "vi": 60,
+    "pl": 60,
+    "id": 60,
+    "uk": 60,
+    "da": 60,
+    "th": 60,
+    "bn": 60,
+    "sw": 60,
+    "ta": 60,
+    "te": 60,
+    "mr": 60,
+    "ur": 60,
+    "fa": 60,
+    "he": 60,
+    "el": 60,
+    "zu": 60,
+    "fil": 60,
+    "is": 60
+   },
+   "per_kind": {
+    "": 1800
+   }
+  },
+  "chat_prompts": {
+   "rows": 750,
+   "sha256": "3ba64272708a3fccfa3d6450c07f79f7ee41c8fa4fbb6b3ec7b2700f55484635",
+   "per_lang": {
+    "en": 25,
+    "zh": 25,
+    "es": 25,
+    "fr": 25,
+    "de": 25,
+    "ja": 25,
+    "ar": 25,
+    "pt": 25,
+    "ru": 25,
+    "ko": 25,
+    "hi": 25,
+    "tr": 25,
+    "vi": 25,
+    "pl": 25,
+    "id": 25,
+    "uk": 25,
+    "da": 25,
+    "th": 25,
+    "bn": 25,
+    "sw": 25,
+    "ta": 25,
+    "te": 25,
+    "mr": 25,
+    "ur": 25,
+    "fa": 25,
+    "he": 25,
+    "el": 25,
+    "zu": 25,
+    "fil": 25,
+    "is": 25
+   },
+   "per_kind": {
+    "chat": 200,
+    "instruct": 250,
+    "reasoning": 100,
+    "translation": 200
+   }
+  },
+  "mc": {
+   "rows": 19839,
+   "sha256": "1b5879440fd83dd597124455465435c4d3fbaf04f8b3edb8fb1108fee4add6de",
+   "per_lang": {
+    "en": 700,
+    "zh": 950,
+    "es": 950,
+    "fr": 950,
+    "de": 839,
+    "ja": 950,
+    "ar": 950,
+    "pt": 950,
+    "ru": 550,
+    "ko": 950,
+    "hi": 950,
+    "tr": 550,
+    "vi": 550,
+    "pl": 550,
+    "id": 950,
+    "uk": 550,
+    "da": 300,
+    "th": 300,
+    "bn": 950,
+    "sw": 700,
+    "ta": 550,
+    "te": 550,
+    "mr": 300,
+    "ur": 550,
+    "fa": 550,
+    "he": 550,
+    "el": 550,
+    "zu": 300,
+    "fil": 550,
+    "is": 300
+   },
+   "per_kind": {
+    "belebele": 9000,
+    "gmmlu_lite": 5200,
+    "include": 5639
+   }
+  },
+  "mgsm": {
+   "rows": 2750,
+   "sha256": "93b8c435c638d3cde83fca9c9178d22fa009d3662fddb7f741bd773809ffca94",
+   "per_lang": {
+    "en": 250,
+    "zh": 250,
+    "es": 250,
+    "fr": 250,
+    "de": 250,
+    "ja": 250,
+    "ru": 250,
+    "th": 250,
+    "bn": 250,
+    "sw": 250,
+    "te": 250
+   },
+   "per_kind": {
+    "": 2750
+   }
+  }
+ }
+}

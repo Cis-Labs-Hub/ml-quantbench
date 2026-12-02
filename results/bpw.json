@@ -1,0 +1,19 @@
+{
+ "gemma4-bf16": 16.1619,
+ "gemma4-cyankiwi-awq": 5.2976,
+ "gemma4-gguf-bf16": 16.01,
+ "gemma4-nvidia-nvfp4": 5.8049,
+ "gemma4-redhat-fp8": 8.4163,
+ "gemma4-redhat-nvfp4": 5.0389,
+ "gemma4-unsloth-udq4km": 5.37,
+ "gemma4-unsloth-udq4kxl": 5.39,
+ "qwen38-bf16": 15.7618,
+ "qwen38-cyankiwi-awq": 5.7224,
+ "qwen38-fp8": 8.6623,
+ "qwen38-gguf-bf16": 16.0,
+ "qwen38-nvidia-nvfp4": 5.9614,
+ "qwen38-radixark-nvfp4": 5.9614,
+ "qwen38-unsloth-nvfp4": 6.3984,
+ "qwen38-unsloth-udq4km": 4.85,
+ "qwen38-unsloth-udq4kxl": 5.17
+}

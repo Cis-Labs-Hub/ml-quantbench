@@ -1,0 +1,5 @@
+base,variant,kl_en,kl_nonen_mean,nonen_ratio_to_w4a4,en_ratio_to_w4a4,nonen_ratio_to_w4a4_lo,en_ratio_to_w4a4_lo,nonen_ratio_to_w4a4_hi,en_ratio_to_w4a4_hi
+gemma4,gemma4-redhat-nvfp4-dq,0.106224,0.13044,0.589763,0.606027,0.582208,0.577275,0.597783,0.632193
+gemma4,gemma4-redhat-nvfp4-dqfused,0.105876,0.130431,0.589724,0.604042,0.582176,0.575026,0.597771,0.631368
+gemma4,gemma4-redhat-nvfp4@w4a16,0.105324,0.130472,0.589907,0.600896,0.582364,0.570796,0.597993,0.627932
+gemma4,gemma4-redhat-nvfp4,0.175279,0.221173,1.0,1.0,1.0,1.0,1.0,1.0

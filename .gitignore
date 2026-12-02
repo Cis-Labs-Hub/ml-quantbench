@@ -1,0 +1,25 @@
+# rebuilt by build_data.py from the pinned sources (data/data_stats.json is tracked)
+data/*.jsonl
+# staging for the Hugging Face dataset repo (not part of the code repository)
+hf_dataset/
+# run outputs, work dirs, logs, environments, builds
+results_raw/
+results_smoke/
+work/
+work_smoke/
+dq/
+logs_followup/
+report_*/
+figures/derived_quantbench.json
+llama.cpp/
+*.tgz
+*.log
+.venv/
+# weights never go in git
+*.safetensors
+*.gguf
+*.bin
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
